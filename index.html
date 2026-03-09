@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Titan Elite Fitness Club — Where Elite Athletes Are Built</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-titan">TITAN</span>
+        <span class="logo-elite"> ELITE</span>
+        <span class="logo-sub">FITNESS CLUB</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#membership" class="nav-cta">Join Elite</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="gold-dot"></span>
+        <span>Exclusive Private Members Club</span>
+        <span class="gold-dot"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line1">WHERE ELITE</span>
+        <span class="line2 gold-text">ATHLETES</span>
+        <span class="line3">ARE BUILT</span>
+      </h1>
+      <p class="hero-sub">
+        Titan Elite Fitness Club is a private luxury gym offering world-class training, cutting-edge equipment, and personalized fitness programs — designed exclusively for those who demand the best.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number gold-text">10K+</span>
+          <span class="stat-label">Active Members</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number gold-text">50+</span>
+          <span class="stat-label">Expert Trainers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number gold-text">10</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number gold-text">24/7</span>
+          <span class="stat-label">Luxury Access</span>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="#membership" class="btn btn-primary">
+          <span>Join the Elite</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#trainers" class="btn btn-secondary">
+          <i class="fas fa-play-circle"></i>
+          <span>Book a Personal Trainer</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <span>Scroll Down</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TICKER STRIP ========== -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>STRENGTH TRAINING</span><span class="gold-sep">✦</span>
+      <span>PERSONAL TRAINING</span><span class="gold-sep">✦</span>
+      <span>CROSSFIT ARENA</span><span class="gold-sep">✦</span>
+      <span>YOGA & MEDITATION</span><span class="gold-sep">✦</span>
+      <span>RECOVERY & ICE BATH</span><span class="gold-sep">✦</span>
+      <span>STEAM & SAUNA</span><span class="gold-sep">✦</span>
+      <span>VIP SUITES</span><span class="gold-sep">✦</span>
+      <span>NUTRITION COACHING</span><span class="gold-sep">✦</span>
+      <span>STRENGTH TRAINING</span><span class="gold-sep">✦</span>
+      <span>PERSONAL TRAINING</span><span class="gold-sep">✦</span>
+      <span>CROSSFIT ARENA</span><span class="gold-sep">✦</span>
+      <span>YOGA & MEDITATION</span><span class="gold-sep">✦</span>
+      <span>RECOVERY & ICE BATH</span><span class="gold-sep">✦</span>
+      <span>STEAM & SAUNA</span><span class="gold-sep">✦</span>
+      <span>VIP SUITES</span><span class="gold-sep">✦</span>
+      <span>NUTRITION COACHING</span><span class="gold-sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-wrapper">
+            <div class="about-img-main">
+              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700&q=80" alt="Titan Elite Gym Interior" />
+            </div>
+            <div class="about-img-accent">
+              <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=80" alt="Training Session" />
+            </div>
+            <div class="about-badge-float">
+              <div class="badge-year">EST.</div>
+              <div class="badge-num gold-text">2016</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">Our Story</div>
+          <h2 class="section-title">The Pinnacle of <span class="gold-text">Fitness Excellence</span></h2>
+          <p class="about-desc">
+            Titan Elite Fitness Club is an exclusive fitness destination established in 2016. Born from a vision to redefine premium fitness, we have built a sanctuary where high performers come to push their limits.
+          </p>
+          <p class="about-desc">
+            Every detail — from our imported equipment to our hand-picked certified trainers — is crafted to deliver an unparalleled fitness experience. We serve celebrities, entrepreneurs, athletes, and individuals who refuse to settle for less.
+          </p>
+          <div class="about-mission">
+            <div class="mission-icon"><i class="fas fa-bullseye"></i></div>
+            <div>
+              <h4>Our Mission</h4>
+              <p>To help individuals achieve peak performance through world-class training and a luxury fitness environment that inspires greatness every single day.</p>
+            </div>
+          </div>
+          <div class="about-features">
+            <div class="feature-chip"><i class="fas fa-check-circle"></i> 10,000+ Active Members</div>
+            <div class="feature-chip"><i class="fas fa-check-circle"></i> 50+ Certified Trainers</div>
+            <div class="feature-chip"><i class="fas fa-check-circle"></i> 24/7 Luxury Access</div>
+            <div class="feature-chip"><i class="fas fa-check-circle"></i> Premium Imported Equipment</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FACILITIES SECTION ========== -->
+  <section class="facilities section" id="facilities">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">World-Class Infrastructure</div>
+        <h2 class="section-title">Premium <span class="gold-text">Facilities</span></h2>
+        <p class="section-subtitle">Every zone designed to maximise performance, recovery, and luxury.</p>
+      </div>
+      <div class="facilities-grid">
+
+        <div class="facility-card" data-delay="0">
+          <div class="facility-icon-wrap">
+            <i class="fas fa-dumbbell"></i>
+          </div>
+          <div class="facility-glow"></div>
+          <h3>Strength Training Zone</h3>
+          <p>State-of-the-art free weights, power racks, and resistance machines imported from Europe. Designed for serious athletes.</p>
+          <div class="facility-tag">24/7 Access</div>
+        </div>
+
+        <div class="facility-card" data-delay="100">
+          <div class="facility-icon-wrap">
+            <i class="fas fa-running"></i>
+          </div>
+          <div class="facility-glow"></div>
+          <h3>Cardio Zone</h3>
+          <p>Premium treadmills, ellipticals, bikes, and rowing machines with smart screens and personalised workout tracking.</p>
+          <div class="facility-tag">Smart Tech</div>
+        </div>
+
+        <div class="facility-card" data-delay="200">
+          <div class="facility-icon-wrap">
+            <i class="fas fa-fire"></i>
+          </div>
+          <div class="facility-glow"></div>
+          <h3>CrossFit Arena</h3>
+          <p>A dedicated high-intensity functional training area with Olympic lifting platforms, rigs, and battle ropes.</p>
+          <div class="facility-tag">High-Intensity</div>
+        </div>
+
+        <div class="facility-card" data-delay="300">
+          <div class="facility-icon-wrap">
+            <i class="fas fa-spa"></i>
+          </div>
+          <div class="facility-glow"></div>
+          <h3>Yoga & Meditation Studio</h3>
+          <p>A serene, sound-isolated studio with ambient lighting, heated flooring, and guided mindfulness sessions.</p>
+          <div class="facility-tag">Mindful Wellness</div>
+        </div>
+
+        <div class="facility-card" data-delay="400">
+          <div class="facility-icon-wrap">
+            <i class="fas fa-snowflake"></i>
+          </div>
+          <div class="facility-glow"></div>
+          <h3>Recovery & Ice Bath Room</h3>
+          <p>Cryotherapy, ice baths, compression therapy, and foam rolling stations for elite-level recovery.</p>
+          <div class="facility-tag">Elite Recovery</div>
+        </div>
+
+        <div class="facility-card" data-delay="500">
+          <div class="facility-icon-wrap">
+            <i class="fas fa-hot-tub"></i>
+          </div>
+          <div class="facility-glow"></div>
+          <h3>Steam & Sauna</h3>
+          <p>Luxurious infrared sauna and steam room facilities with aromatherapy, designed for deep detox and relaxation.</p>
+          <div class="facility-tag">Luxury Wellness</div>
+        </div>
+
+        <div class="facility-card" data-delay="600">
+          <div class="facility-icon-wrap">
+            <i class="fas fa-crown"></i>
+          </div>
+          <div class="facility-glow"></div>
+          <h3>VIP Personal Training Suites</h3>
+          <p>Fully private, bespoke training rooms exclusively for VIP members and their personal trainers. Completely confidential.</p>
+          <div class="facility-tag">VIP Exclusive</div>
+        </div>
+
+        <div class="facility-card" data-delay="700">
+          <div class="facility-icon-wrap">
+            <i class="fas fa-utensils"></i>
+          </div>
+          <div class="facility-glow"></div>
+          <h3>Nutrition & Supplement Bar</h3>
+          <p>Curated protein shakes, supplements, and healthy food options prepared by in-house nutritionists.</p>
+          <div class="facility-tag">Fuel Your Body</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRAINERS SECTION ========== -->
+  <section class="trainers section" id="trainers">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">The Best in the Business</div>
+        <h2 class="section-title">Meet Our <span class="gold-text">Elite Trainers</span></h2>
+        <p class="section-subtitle">Hand-picked, internationally certified coaches dedicated to your transformation.</p>
+      </div>
+      <div class="trainers-grid">
+
+        <div class="trainer-card">
+          <div class="trainer-img-wrap">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=400&q=80" alt="Alex Carter" />
+            <div class="trainer-overlay">
+              <div class="trainer-socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-badge">Strength Coach</div>
+            <h3>Alex Carter</h3>
+            <p>Former national-level powerlifter turned elite coach. Specialises in progressive overload, muscle hypertrophy, and athletic conditioning.</p>
+            <div class="trainer-meta">
+              <span><i class="fas fa-medal"></i> 12 Years Experience</span>
+              <span><i class="fas fa-users"></i> 500+ Clients</span>
+            </div>
+            <a href="#contact" class="trainer-btn">Book Session</a>
+          </div>
+        </div>
+
+        <div class="trainer-card">
+          <div class="trainer-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?w=400&q=80" alt="Daniel Ross" />
+            <div class="trainer-overlay">
+              <div class="trainer-socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-badge">Body Transformation Expert</div>
+            <h3>Daniel Ross</h3>
+            <p>Celebrity body transformation coach with a science-backed approach to fat loss, muscle gain, and metabolic conditioning.</p>
+            <div class="trainer-meta">
+              <span><i class="fas fa-medal"></i> 10 Years Experience</span>
+              <span><i class="fas fa-users"></i> 400+ Clients</span>
+            </div>
+            <a href="#contact" class="trainer-btn">Book Session</a>
+          </div>
+        </div>
+
+        <div class="trainer-card">
+          <div class="trainer-img-wrap">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&q=80" alt="Sophia Blake" />
+            <div class="trainer-overlay">
+              <div class="trainer-socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-badge">Yoga & Mobility Coach</div>
+            <h3>Sophia Blake</h3>
+            <p>Internationally trained yoga instructor and mobility specialist helping athletes achieve flexibility, balance, and mental clarity.</p>
+            <div class="trainer-meta">
+              <span><i class="fas fa-medal"></i> 8 Years Experience</span>
+              <span><i class="fas fa-users"></i> 300+ Clients</span>
+            </div>
+            <a href="#contact" class="trainer-btn">Book Session</a>
+          </div>
+        </div>
+
+        <div class="trainer-card">
+          <div class="trainer-img-wrap">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=400&q=80" alt="Marcus Reid" />
+            <div class="trainer-overlay">
+              <div class="trainer-socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-badge">CrossFit & Endurance Coach</div>
+            <h3>Marcus Reid</h3>
+            <p>Elite CrossFit level-3 certified trainer with expertise in HIIT, Olympic weightlifting, and endurance performance training.</p>
+            <div class="trainer-meta">
+              <span><i class="fas fa-medal"></i> 9 Years Experience</span>
+              <span><i class="fas fa-users"></i> 350+ Clients</span>
+            </div>
+            <a href="#contact" class="trainer-btn">Book Session</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MEMBERSHIP SECTION ========== -->
+  <section class="membership section" id="membership">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Invest in Yourself</div>
+        <h2 class="section-title">Choose Your <span class="gold-text">Membership</span></h2>
+        <p class="section-subtitle">Transparent pricing. Unmatched value. Exclusive benefits.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <div class="pricing-tier">Silver</div>
+          <div class="pricing-icon"><i class="fas fa-medal"></i></div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">3,000</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Full Gym Access</li>
+            <li><i class="fas fa-check"></i> Cardio & Strength Zone</li>
+            <li><i class="fas fa-check"></i> Locker Room Access</li>
+            <li><i class="fas fa-check"></i> Group Classes (2/week)</li>
+            <li><i class="fas fa-check"></i> Diet Plan Consultation</li>
+            <li class="disabled"><i class="fas fa-times"></i> Personal Training Sessions</li>
+            <li class="disabled"><i class="fas fa-times"></i> VIP Lounge Access</li>
+          </ul>
+          <a href="#contact" class="pricing-btn">Get Started</a>
+        </div>
+
+        <div class="pricing-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-tier gold-text">Gold</div>
+          <div class="pricing-icon gold-icon"><i class="fas fa-trophy"></i></div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">5,000</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Everything in Silver</li>
+            <li><i class="fas fa-check"></i> Unlimited Group Classes</li>
+            <li><i class="fas fa-check"></i> 2 Personal Training Sessions</li>
+            <li><i class="fas fa-check"></i> Steam & Sauna Access</li>
+            <li><i class="fas fa-check"></i> Nutrition Supplement Bar</li>
+            <li><i class="fas fa-check"></i> Monthly Body Analysis</li>
+            <li class="disabled"><i class="fas fa-times"></i> VIP Suite Access</li>
+          </ul>
+          <a href="#contact" class="pricing-btn gold-btn">Get Started</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-tier">Elite</div>
+          <div class="pricing-icon"><i class="fas fa-crown"></i></div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">10,000</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Everything in Gold</li>
+            <li><i class="fas fa-check"></i> Unlimited Personal Training</li>
+            <li><i class="fas fa-check"></i> VIP Lounge Access</li>
+            <li><i class="fas fa-check"></i> Recovery Room Access</li>
+            <li><i class="fas fa-check"></i> Custom Diet Plan</li>
+            <li><i class="fas fa-check"></i> Guest Passes (2/month)</li>
+            <li><i class="fas fa-check"></i> Priority Booking</li>
+          </ul>
+          <a href="#contact" class="pricing-btn">Get Started</a>
+        </div>
+
+        <div class="pricing-card vip-card">
+          <div class="pricing-tier gold-text">VIP Personal Training</div>
+          <div class="pricing-icon gold-icon"><i class="fas fa-star"></i></div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">20,000</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> All Elite Benefits</li>
+            <li><i class="fas fa-check"></i> Private VIP Training Suite</li>
+            <li><i class="fas fa-check"></i> Dedicated Head Trainer</li>
+            <li><i class="fas fa-check"></i> 24/7 Coach Availability</li>
+            <li><i class="fas fa-check"></i> Weekly Progress Reports</li>
+            <li><i class="fas fa-check"></i> Celebrity & HNI Exclusive</li>
+            <li><i class="fas fa-check"></i> Full Nutritional Support</li>
+          </ul>
+          <a href="#contact" class="pricing-btn gold-btn">Apply for VIP</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION ========== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">See the Transformation</div>
+        <h2 class="section-title">Gallery & <span class="gold-text">Transformations</span></h2>
+        <p class="section-subtitle">Real results from real members. This is what commitment looks like.</p>
+      </div>
+      <div class="gallery-tabs">
+        <button class="tab-btn active" data-tab="all">All</button>
+        <button class="tab-btn" data-tab="gym">Gym Interior</button>
+        <button class="tab-btn" data-tab="training">Training</button>
+        <button class="tab-btn" data-tab="transformation">Transformations</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item large" data-category="gym">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" alt="Gym Interior" />
+          <div class="gallery-overlay"><span>Premium Gym Floor</span></div>
+        </div>
+        <div class="gallery-item" data-category="training">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=500&q=80" alt="Training" />
+          <div class="gallery-overlay"><span>Strength Training</span></div>
+        </div>
+        <div class="gallery-item" data-category="training">
+          <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=500&q=80" alt="Training Session" />
+          <div class="gallery-overlay"><span>Personal Training</span></div>
+        </div>
+        <div class="gallery-item" data-category="gym">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=500&q=80" alt="Cardio Zone" />
+          <div class="gallery-overlay"><span>Cardio Zone</span></div>
+        </div>
+        <div class="gallery-item large" data-category="transformation">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80" alt="Transformation" />
+          <div class="gallery-overlay"><span>Body Transformation</span></div>
+        </div>
+        <div class="gallery-item" data-category="training">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=500&q=80" alt="Workout" />
+          <div class="gallery-overlay"><span>CrossFit Arena</span></div>
+        </div>
+        <div class="gallery-item" data-category="gym">
+          <img src="https://images.unsplash.com/photo-1591291621164-2c6367723315?w=500&q=80" alt="Yoga Studio" />
+          <div class="gallery-overlay"><span>Yoga Studio</span></div>
+        </div>
+        <div class="gallery-item" data-category="training">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=500&q=80" alt="Weight Training" />
+          <div class="gallery-overlay"><span>Weight Training</span></div>
+        </div>
+        <div class="gallery-item" data-category="transformation">
+          <img src="https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?w=500&q=80" alt="Member Training" />
+          <div class="gallery-overlay"><span>Member Progress</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PERSONAL TRAINING SECTION ========== -->
+  <section class="personal-training section" id="personal-training">
+    <div class="pt-bg-overlay"></div>
+    <div class="container">
+      <div class="pt-grid">
+        <div class="pt-content">
+          <div class="section-tag">1-on-1 Excellence</div>
+          <h2 class="section-title">Personalized <span class="gold-text">Training Programs</span></h2>
+          <p class="pt-desc">Our elite personal training service is the pinnacle of fitness coaching. Every program is uniquely crafted around your goals, body type, and lifestyle.</p>
+          <div class="pt-benefits">
+            <div class="pt-benefit">
+              <div class="pt-benefit-icon"><i class="fas fa-clipboard-list"></i></div>
+              <div>
+                <h4>Customized Workout Plans</h4>
+                <p>Scientifically designed, periodised training programs tailored exclusively to your goals and fitness level.</p>
+              </div>
+            </div>
+            <div class="pt-benefit">
+              <div class="pt-benefit-icon"><i class="fas fa-apple-alt"></i></div>
+              <div>
+                <h4>Diet & Nutrition Consultation</h4>
+                <p>Personalised meal plans and supplement protocols designed by certified nutritionists for maximum results.</p>
+              </div>
+            </div>
+            <div class="pt-benefit">
+              <div class="pt-benefit-icon"><i class="fas fa-chart-line"></i></div>
+              <div>
+                <h4>Advanced Body Analysis</h4>
+                <p>State-of-the-art body composition analysis, VO2 max testing, and biometric tracking every 4 weeks.</p>
+              </div>
+            </div>
+            <div class="pt-benefit">
+              <div class="pt-benefit-icon"><i class="fas fa-user-shield"></i></div>
+              <div>
+                <h4>1-on-1 Private Coaching</h4>
+                <p>Exclusive private sessions in our VIP suites with your dedicated trainer — 100% personalised, 100% confidential.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">
+            <span>Start Your Transformation</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="pt-visual">
+          <div class="pt-img-wrap">
+            <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&q=80" alt="Personal Training" />
+            <div class="pt-card-float">
+              <div class="pt-card-icon gold-text"><i class="fas fa-fire"></i></div>
+              <div>
+                <div class="pt-card-num gold-text">98%</div>
+                <div class="pt-card-label">Client Success Rate</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS SECTION ========== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Real Results. Real People.</div>
+        <h2 class="section-title">What Our <span class="gold-text">Members Say</span></h2>
+        <p class="section-subtitle">Hear directly from the elite community that trusts Titan.</p>
+      </div>
+      <div class="testimonials-wrapper">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"The best gym experience I've ever had. The environment, trainers, and equipment are absolutely world-class. There's nowhere else like it."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AM</div>
+              <div>
+                <strong>Arjun Mehta</strong>
+                <span>CEO, TechVentures India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"In 4 months with Daniel Ross, I lost 18kg and transformed my body completely. The VIP suite gave me privacy I couldn't find anywhere else."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RK</div>
+              <div>
+                <strong>Radhika Kapoor</strong>
+                <span>Bollywood Actor</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"As a professional athlete, I've trained at facilities worldwide. Titan Elite Fitness Club stands with the best globally. The recovery room alone is incredible."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">VS</div>
+              <div>
+                <strong>Vikas Sharma</strong>
+                <span>Professional Cricketer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Sophia completely changed my approach to fitness. Her yoga and mobility program fixed my chronic back pain and improved my performance massively."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">NK</div>
+              <div>
+                <strong>Neha Khanna</strong>
+                <span>Investment Banker</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Alex Carter pushed me beyond limits I didn't know I had. In 6 months, I went from beginner to competing in national-level powerlifting."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SP</div>
+              <div>
+                <strong>Siddharth Patel</strong>
+                <span>Entrepreneur</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testimonial-controls">
+          <button class="testi-btn" id="testiPrev"><i class="fas fa-chevron-left"></i></button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" id="testiNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section section">
+    <div class="cta-bg">
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content">
+        <div class="cta-tag">Your Journey Starts Now</div>
+        <h2 class="cta-title">Become the Strongest<br /><span class="gold-text">Version of Yourself</span></h2>
+        <p class="cta-sub">Join over 10,000 elite members who chose to invest in themselves. Your transformation begins with a single decision.</p>
+        <div class="cta-buttons">
+          <a href="#membership" class="btn btn-primary">
+            <span>Join Now</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-outline-gold">
+            <i class="fas fa-calendar-check"></i>
+            <span>Book Free Trial</span>
+          </a>
+        </div>
+        <div class="cta-trust">
+          <div class="trust-item"><i class="fas fa-shield-alt gold-text"></i> No Contract Required</div>
+          <div class="trust-item"><i class="fas fa-undo gold-text"></i> 7-Day Free Trial</div>
+          <div class="trust-item"><i class="fas fa-headset gold-text"></i> 24/7 Member Support</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Get in Touch</div>
+        <h2 class="section-title">Contact <span class="gold-text">Us</span></h2>
+        <p class="section-subtitle">Ready to begin? Our team is available 24/7 to assist you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Location</h4>
+              <p>Titan Elite Fitness Club<br />Bandra West, Mumbai, India — 400050</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 90000 56789</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>info@titanelitefitness.com</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Open 24 Hours — 7 Days a Week<br />Personal Training: 6AM – 10PM</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>Interested In</label>
+              <select required>
+                <option value="">Select a Program</option>
+                <option>Silver Membership</option>
+                <option>Gold Membership</option>
+                <option>Elite Membership</option>
+                <option>VIP Personal Training</option>
+                <option>Book Free Trial</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="4" placeholder="Tell us about your fitness goals..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Send Enquiry</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-titan">TITAN</span>
+              <span class="logo-elite"> ELITE</span>
+              <span class="logo-sub"> FITNESS CLUB</span>
+            </div>
+            <p>Luxury fitness for high performers. Where champions are built and legends are forged.</p>
+            <div class="footer-socials">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#facilities">Facilities</a></li>
+              <li><a href="#trainers">Our Trainers</a></li>
+              <li><a href="#membership">Membership Plans</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Membership</h4>
+            <ul>
+              <li><a href="#membership">Silver — ₹3,000/mo</a></li>
+              <li><a href="#membership">Gold — ₹5,000/mo</a></li>
+              <li><a href="#membership">Elite — ₹10,000/mo</a></li>
+              <li><a href="#membership">VIP Training — ₹20,000/mo</a></li>
+              <li><a href="#contact">Book Free Trial</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul class="footer-contact-list">
+              <li><i class="fas fa-map-marker-alt"></i> Bandra West, Mumbai, India</li>
+              <li><i class="fas fa-phone-alt"></i> +91 90000 56789</li>
+              <li><i class="fas fa-envelope"></i> info@titanelitefitness.com</li>
+              <li><i class="fas fa-clock"></i> Open 24/7</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Titan Elite Fitness Club. All Rights Reserved. Designed for the Elite.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MADE BY CREDIT STRIP -->
+    <div class="credit-strip">
+      <div class="credit-inner">
+        <div class="credit-glow-left"></div>
+        <div class="credit-glow-right"></div>
+        <div class="credit-content">
+          <span class="credit-crafted">✦ Crafted with</span>
+          <span class="credit-heart"><i class="fas fa-heart"></i></span>
+          <span class="credit-crafted">by</span>
+          <span class="credit-brand">
+            <span class="credit-logo-pc">PC</span>
+            <span class="credit-logo-studio">STUDIO</span>
+            <span class="credit-logo-city">GONDIA</span>
+          </span>
+          <span class="credit-amp">&amp;</span>
+          <span class="credit-name">Prashant Chaturvedi</span>
+        </div>
+        <div class="credit-tagline">Turning Visions into Digital Masterpieces</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
